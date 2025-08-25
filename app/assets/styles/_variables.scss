@@ -1,0 +1,40 @@
+$font-1: 'Futura Std', sans-serif;
+$font-2: $font-1;
+
+$color-1: #ef5957;
+$color-1-lt: #f2b4b3;
+$color-1-dk: #a63d3c;
+$color-text: $color-1;
+$color-bg: #f5cec7;
+$color-bg-lt: #fae1dc;
+
+$site-mxw: 1440px;
+$header-ht: 105px;
+$header-ht-short: 70px;
+$social-icon-ht-d: 35px;
+$social-icon-ht-m: 25px;
+
+// %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+// BREAKPOINTS
+$bp-xl: 1200px;
+$bp-lg: 992px;
+$bp-md: 768px;
+$bp-sm: 576px;
+$bp-xs: 420px;
+$bp-xxs: 370px;
+
+// %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+// MEDIA QUERIES
+$mxw-xl: '(max-width: #{$bp-xl - 1})';
+$mxw-lg: '(max-width: #{$bp-lg - 1})';
+$mxw-md: '(max-width: #{$bp-md - 1})';
+$mxw-sm: '(max-width: #{$bp-sm - 1})';
+$mxw-xs: '(max-width: #{$bp-xs - 1})';
+$mxw-xxs: '(max-width: #{$bp-xxs - 1})';
+
+$mnw-xxs: '(min-width: #{$bp-xxs})';
+$mnw-xs: '(min-width: #{$bp-xs})';
+$mnw-sm: '(min-width: #{$bp-sm})';
+$mnw-md: '(min-width: #{$bp-md})';
+$mnw-lg: '(min-width: #{$bp-lg})';
+$mnw-xl: '(min-width: #{$bp-xl})';

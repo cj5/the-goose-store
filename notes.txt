@@ -1,0 +1,11 @@
+Bluehost DB:
+Name: lakesar6_the_goose_store
+U: lakesar6_the_goose_store
+P: @Thegoosestore5
+
+WP Admin
+U: Admin
+P: @turdshere3994
+
+Font:
+https://www.cdnfonts.com/futura-std-4.font
