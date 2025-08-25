@@ -2,9 +2,9 @@
   <header class="flex aic">
     <div class="container">
       <div class="header-wrap flex jcsb">
-        <a href="#" class="logo-wrap mr-4">
+        <RouterLink to="/" class="logo-wrap mr-4">
           <img src="/assets/images/logo.png" class="logo" alt="The Goose Store. Purveyor of Silliness."></img>
-        </a>
+        </RouterLink>
         <nav class="flex aic">
           <ul class="flex">
             <li>

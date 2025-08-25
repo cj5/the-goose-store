@@ -3,6 +3,9 @@ export default defineNuxtConfig({
   app: {
     head: {
       title: 'The Goose Store',
+      meta: [
+        { name: 'description', content: 'Purveyor of silliness', }
+      ],
       link: [
         { rel: 'stylesheet', href: 'https://fonts.cdnfonts.com/css/futura-std-4' },
       ],
@@ -11,20 +14,12 @@ export default defineNuxtConfig({
 
   modules: [
     '@nuxtjs/tailwindcss',
-    '@nuxtjs/google-fonts',
     'nuxt-purgecss',
     '@pinia/nuxt',
   ],
 
   tailwindcss: {
     // Options
-  },
-
-  googleFonts: {
-    families: {
-      Mulish: true,
-      Borel: true,
-    },
   },
 
   devServer: {

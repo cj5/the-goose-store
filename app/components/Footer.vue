@@ -3,9 +3,9 @@
     <div class="container">
       <div class="footer-wrap">
         <div class="flex fdc jcc aic">
-          <a href="#" class="logo-wrap">
+          <RouterLink to="/" class="logo-wrap">
             <img src="/assets/images/logo-vertical.png" class="logo" alt="">
-          </a>
+          </RouterLink>
           <div class="logos mt-5 mb-3">
             <ul class="flex">
               <li>
@@ -49,6 +49,7 @@ const year = new Date().getFullYear();
 @use '/assets/styles/variables' as v;
 @use '/assets/styles/mixins' as m;
 footer {
+  background-color: v.$color-bg;
   border-top: 1px solid v.$color-1;
   padding: 50px 0;
 }

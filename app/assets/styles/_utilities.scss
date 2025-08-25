@@ -1,3 +1,5 @@
+@use 'variables' as v;
+
 @for $i from 0 through 20 {
   .m-#{$i} {
     margin: #{$i * 10}px !important;
@@ -76,11 +78,17 @@
 .gray {
   color: gray;
 }
+.color-1-dk {
+  color: v.$color-1-dk;
+}
 .italic {
   font-style: italic;
 }
 .flex {
   display: flex !important;
+}
+.flex-auto {
+  flex: 1 1 auto;
 }
 .fdc {
   flex-direction: column;
@@ -119,7 +127,8 @@
   text-align: center;
 }
 .bold {
-  font-weight: bold;
+  // font-weight: bold;
+  font-weight: 650;
 }
 .fw-normal {
   font-weight: normal;
